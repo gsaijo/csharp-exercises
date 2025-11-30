@@ -1,0 +1,15 @@
+C:\Users\gsaijo\Documents\csharp\7ContactManager\bin\Debug\net10.0\7ContactManager.exe
+C:\Users\gsaijo\Documents\csharp\7ContactManager\bin\Debug\net10.0\7ContactManager.deps.json
+C:\Users\gsaijo\Documents\csharp\7ContactManager\bin\Debug\net10.0\7ContactManager.runtimeconfig.json
+C:\Users\gsaijo\Documents\csharp\7ContactManager\bin\Debug\net10.0\7ContactManager.dll
+C:\Users\gsaijo\Documents\csharp\7ContactManager\bin\Debug\net10.0\7ContactManager.pdb
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.AssemblyInfoInputs.cache
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.AssemblyInfo.cs
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.csproj.CoreCompileInputs.cache
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.sourcelink.json
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.dll
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\refint\7ContactManager.dll
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.pdb
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\7ContactManager.genruntimeconfig.cache
+C:\Users\gsaijo\Documents\csharp\7ContactManager\obj\Debug\net10.0\ref\7ContactManager.dll
