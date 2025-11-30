@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("MaskTheCreditCard")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8bc77cb6990326b2d1d0f5649f43083e2a549962")]
 [assembly: System.Reflection.AssemblyProductAttribute("MaskTheCreditCard")]
 [assembly: System.Reflection.AssemblyTitleAttribute("MaskTheCreditCard")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
