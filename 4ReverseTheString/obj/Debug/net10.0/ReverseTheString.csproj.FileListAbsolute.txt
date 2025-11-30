@@ -1,0 +1,14 @@
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\bin\Debug\net10.0\ReverseTheString.exe
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\bin\Debug\net10.0\ReverseTheString.deps.json
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\bin\Debug\net10.0\ReverseTheString.runtimeconfig.json
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\bin\Debug\net10.0\ReverseTheString.dll
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\bin\Debug\net10.0\ReverseTheString.pdb
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.AssemblyInfoInputs.cache
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.AssemblyInfo.cs
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.csproj.CoreCompileInputs.cache
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.dll
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\refint\ReverseTheString.dll
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.pdb
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ReverseTheString.genruntimeconfig.cache
+C:\Users\gsaijo\Documents\csharp\4ReverseTheString\obj\Debug\net10.0\ref\ReverseTheString.dll

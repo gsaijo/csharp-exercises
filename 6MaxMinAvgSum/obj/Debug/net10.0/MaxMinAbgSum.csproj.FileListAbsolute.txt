@@ -1,0 +1,14 @@
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\bin\Debug\net10.0\MaxMinAbgSum.exe
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\bin\Debug\net10.0\MaxMinAbgSum.deps.json
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\bin\Debug\net10.0\MaxMinAbgSum.runtimeconfig.json
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\bin\Debug\net10.0\MaxMinAbgSum.dll
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\bin\Debug\net10.0\MaxMinAbgSum.pdb
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.AssemblyInfoInputs.cache
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.AssemblyInfo.cs
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.csproj.CoreCompileInputs.cache
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.dll
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\refint\MaxMinAbgSum.dll
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.pdb
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\MaxMinAbgSum.genruntimeconfig.cache
+C:\Users\gsaijo\Documents\csharp\6MaxMinAvgSum\obj\Debug\net10.0\ref\MaxMinAbgSum.dll

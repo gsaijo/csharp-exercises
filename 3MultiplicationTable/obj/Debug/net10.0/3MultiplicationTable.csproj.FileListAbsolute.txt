@@ -1,0 +1,14 @@
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\bin\Debug\net10.0\3MultiplicationTable.exe
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\bin\Debug\net10.0\3MultiplicationTable.deps.json
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\bin\Debug\net10.0\3MultiplicationTable.runtimeconfig.json
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\bin\Debug\net10.0\3MultiplicationTable.dll
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\bin\Debug\net10.0\3MultiplicationTable.pdb
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.AssemblyInfoInputs.cache
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.AssemblyInfo.cs
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.csproj.CoreCompileInputs.cache
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.dll
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\refint\3MultiplicationTable.dll
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.pdb
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\3MultiplicationTable.genruntimeconfig.cache
+C:\Users\gsaijo\Documents\csharp\3MultiplicationTable\obj\Debug\net10.0\ref\3MultiplicationTable.dll

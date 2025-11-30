@@ -1,0 +1,14 @@
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\bin\Debug\net10.0\MaskTheCreditCard.exe
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\bin\Debug\net10.0\MaskTheCreditCard.deps.json
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\bin\Debug\net10.0\MaskTheCreditCard.runtimeconfig.json
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\bin\Debug\net10.0\MaskTheCreditCard.dll
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\bin\Debug\net10.0\MaskTheCreditCard.pdb
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.AssemblyInfoInputs.cache
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.AssemblyInfo.cs
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.csproj.CoreCompileInputs.cache
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.dll
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\refint\MaskTheCreditCard.dll
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.pdb
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\MaskTheCreditCard.genruntimeconfig.cache
+C:\Users\gsaijo\Documents\csharp\5MaskTheCreditCard\obj\Debug\net10.0\ref\MaskTheCreditCard.dll
